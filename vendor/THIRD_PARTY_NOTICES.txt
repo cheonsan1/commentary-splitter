@@ -1,0 +1,11 @@
+Commentary Splitter PWA third-party notices
+
+PDF-LIB 1.17.1 — MIT (pdf-lib-LICENSE.txt)
+@pdf-lib/fontkit 1.1.1 — MIT. Fork author: Andrew Dillon; upstream fontkit by Devon Govett. See fontkit-LICENSE.txt and fontkit-package.json.
+PDF.js 4.10.38 — Apache 2.0 (pdfjs-LICENSE.txt). Included CMaps and standard fonts retain their bundled notices.
+JSZip 3.10.1 — MIT or GPLv3; distributed under MIT (jszip-LICENSE.txt).
+Tesseract.js 6.0.1 and Tesseract.js-core 6.0.0 — Apache 2.0 (tesseract-LICENSE.txt, tesseract-core-LICENSE.txt).
+Korean and English recognition data — tessdata fast models, Apache 2.0 (tessdata-LICENSE.txt).
+Nanum Gothic — SIL Open Font License 1.1 (../fonts/OFL.txt).
+
+All runtime scripts, recognition data, and fonts are included on this origin. No CDN is contacted during PDF processing or OCR.

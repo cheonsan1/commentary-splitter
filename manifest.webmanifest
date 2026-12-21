@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "주석나누미 · Commentary Splitter",
+  "short_name": "주석나누미",
+  "description": "PDF 주석을 장별 또는 누적으로 나누어 저장합니다.",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f6f1",
+  "theme_color": "#245d46",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
