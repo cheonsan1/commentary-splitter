@@ -2,7 +2,7 @@
   "id": "./",
   "name": "주석나누미 · Commentary Splitter",
   "short_name": "주석나누미",
-  "description": "PDF 주석을 장별 또는 누적으로 나누어 저장합니다.",
+  "description": "PDF 주석을 장별·누적으로 나누거나 EPUB 목차 항목을 Markdown·Word로 내보냅니다.",
   "lang": "ko",
   "start_url": "./",
   "scope": "./",

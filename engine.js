@@ -109,7 +109,7 @@ async function ocr(p,notify){
 function start(task,l){const key=id(),job={state:'running',message:msg('처리하고 있습니다.','Processing.',l)};jobs.set(key,job);Promise.resolve().then(()=>task(m=>job.message=m)).then(result=>{job.state='done';job.result=result}).catch(e=>{job.state='error';job.message=e.message});return {job:key}}
 export const engine={
  async request(route,p={},l='ko'){
-  if(route==='info')return {sample:true,ocr:true,version:'5.0-PWA'};
+  if(route==='info')return {sample:true,ocr:true,version:'5.1-PWA'};
   if(route==='sample')return start(async n=>analyze(await (await fetch('./demo.pdf')).arrayBuffer(),'demo.pdf',l,n),l);
   if(route==='upload')return start(n=>analyze(p.bytes,p.name,l,n),l);
   if(route==='plan')return {plans:plan(p)};
